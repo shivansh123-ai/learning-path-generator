@@ -201,8 +201,3 @@ python -m unittest discover -s tests -v
 
 ---
 
-## Demo & Submission Links
-
-- **GitHub Repository:** *(add your link after upload)*
-- **Live Demo / Video Presentation:** *(add your link)*
-- **LinkedIn Post:** *(add your link)*
