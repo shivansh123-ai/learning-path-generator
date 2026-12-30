@@ -71,7 +71,7 @@ See detailed step-by-step docs:
 
 | Layer | Technology |
 | :--- | :--- |
-| LLM Provider | **Google Gemini** (`gemini-2.5-flash`) via `init_chat_model()` |
+| LLM Provider | **Google Gemini** (`gemini-3.5-flash-lite`) via `init_chat_model()` |
 | Orchestration | **LangChain LCEL** (`RunnableParallel`, `RunnablePassthrough`, `RunnableBranch`, `ChatPromptTemplate`) |
 | Output Parsing | `PydanticOutputParser`, `CommaSeparatedListOutputParser`, `StrOutputParser` |
 | Graph Visualization | **Grandalf** ASCII graph + Mermaid |
