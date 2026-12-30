@@ -1,6 +1,6 @@
-langchain>=0.3.20
-langchain-core>=0.3.40
-langchain-google-genai>=2.0.10
+langchain>=0.3.20,<1.0
+langchain-core>=0.3.40,<1.0
+langchain-google-genai>=2.1.0,<3.0
 grandalf>=0.8
 pydantic>=2.10,<2.12
 python-dotenv>=1.0.1
